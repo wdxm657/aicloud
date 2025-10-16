@@ -1,0 +1,45 @@
+# Flake8配置文件
+# 遵循阿里云和Google代码规范
+
+[flake8]
+# 最大行长度
+max-line-length = 88
+
+# 忽略的错误代码
+ignore = 
+    # E203: whitespace before ':' (与black冲突)
+    E203,
+    # W503: line break before binary operator (与black冲突)
+    W503,
+    # E501: line too long (由black处理)
+    E501
+
+# 排除的目录和文件
+exclude = 
+    .git,
+    __pycache__,
+    .venv,
+    venv,
+    .pytest_cache,
+    .mypy_cache,
+    build,
+    dist,
+    *.egg-info,
+    migrations,
+    node_modules
+
+# 每个文件的最大复杂度
+max-complexity = 10
+
+# 导入顺序检查
+import-order-style = google
+
+# 统计信息
+statistics = True
+count = True
+
+# 显示源代码
+show-source = True
+
+# 显示pep8
+show-pep8 = True

@@ -1,0 +1,58 @@
+# YOLO11 高并发云服务器依赖
+# 支持Ubuntu 24.04 LTS和CUDA 12.1
+
+# 核心框架
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+pydantic==2.10.0
+
+# YOLO和计算机视觉
+ultralytics==8.3.0
+torch>=2.5.0
+torchvision>=0.20.0
+opencv-python==4.10.0.84
+pillow==11.0.0
+
+# Redis和缓存
+redis==5.2.0
+aioredis==2.0.1
+
+# 异步处理
+asyncio-mqtt==0.16.1
+aiofiles==24.1.0
+aiohttp==3.11.0
+
+# 数据处理
+pandas==2.2.3
+scipy==1.14.1
+
+# 监控和日志
+prometheus-client==0.21.0
+structlog==24.4.0
+
+# 安全和认证
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.20
+
+# 配置管理
+python-dotenv==1.0.1
+pyyaml==6.0.2
+
+# 工具库
+requests==2.32.3
+httpx==0.28.1
+tenacity==9.0.0
+
+# 开发和测试
+pytest==8.3.4
+pytest-asyncio==0.24.0
+black==24.10.0
+flake8==7.1.1
+mypy==1.13.0
+isort==5.13.2
+pre-commit==4.0.1
+
+# 性能优化
+orjson==3.10.12
+ujson==5.10.0
